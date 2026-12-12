@@ -1,3 +1,5 @@
+> Imported copy of [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) by basicmachines-co, kept for reference.
+
 <!-- mcp-name: io.github.basicmachines-co/basic-memory -->
 [![MCP Toplist](https://mcptoplist.com/badge/io.github.basicmachines-co%2Fbasic-memory.svg)](https://mcptoplist.com/server/io.github.basicmachines-co%2Fbasic-memory)
 

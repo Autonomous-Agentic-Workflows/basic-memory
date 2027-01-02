@@ -1,4 +1,5 @@
 # Basic Memory - Modern Command Runner
+# ORC-247 Postgres Integration baseline run (no functional change)
 
 PYTEST_FLAGS := env_var_or_default("BASIC_MEMORY_PYTEST_FLAGS", "--import-mode=importlib")
 TESTMON_SELECT_FLAGS := env_var_or_default("BASIC_MEMORY_TESTMON_SELECT_FLAGS", "--import-mode=importlib --testmon --testmon-forceselect")

@@ -375,7 +375,7 @@ def test_triage_workflow_defines_one_semantic_mutation() -> None:
         "group": "claude-issue-triage-${{ github.event.issue.number }}",
         "cancel-in-progress": False,
     }
-    assert action_step["uses"] == "anthropics/claude-code-action@v1"
+    assert action_step["uses"] == "anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23"
     assert "call the triage helper exactly once" in prompt
     assert "--type TYPE --component COMPONENT" in prompt
     assert "Do not probe labels" in prompt

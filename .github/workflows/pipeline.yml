@@ -9,13 +9,15 @@ on:
 
 permissions:
   contents: read
-  security-events: write
-  id-token: write
-  actions: read
 
 jobs:
   call-central-devops:
-    uses: Autonomous-Agentic-Workflows/central-actions/.github/workflows/central-ci.yml@v1.0.1
+    permissions:
+      contents: read
+      security-events: write
+      id-token: write
+      actions: read
+    uses: Autonomous-Agentic-Workflows/central-actions/.github/workflows/central-ci.yml@431d5b20885a333d589087e3393c7f5c7b05c7d7 # v1.0.1
     with:
       environment: production
       language: python

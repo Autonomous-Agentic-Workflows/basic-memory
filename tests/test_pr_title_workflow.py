@@ -8,7 +8,7 @@ def _semantic_pr_action_inputs() -> dict[str, Any]:
     workflow = yaml.safe_load(Path(".github/workflows/pr-title.yml").read_text(encoding="utf-8"))
     steps = workflow["jobs"]["main"]["steps"]
     action_step = next(
-        step for step in steps if step.get("uses") == "amannn/action-semantic-pull-request@v6"
+        step for step in steps if step.get("uses") == "amannn/action-semantic-pull-request@b0fd9c20aede61f407aa35cbbc880859a51ceac5"
     )
     return action_step["with"]
 
